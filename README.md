@@ -1,5 +1,7 @@
 # Promtail Ansible Role
-**WIP role, use with caution**  
+
+> [!WARNING]
+> This project has moved to [MASH](https://github.com/mother-of-all-self-hosting/ansible-role-promtail)
 
 This is an [Ansible](https://www.ansible.com/) role which installs [Promtail](https://grafana.com/oss/promtail/) to run as a [Docker](https://www.docker.com/) container wrapped in a systemd service.
 
